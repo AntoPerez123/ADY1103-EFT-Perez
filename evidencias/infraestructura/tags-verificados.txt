@@ -1,0 +1,4 @@
+Resultado de terminal comunicado por la estudiante, 07-12-2026. Identificadores de cuenta y recursos omitidos.
+Instancia EC2: Project=ADY1103-EFT, Rubro=Contabilidad, Environment=Produccion, Owner=Antonia-Perez, BusinessUnit=Contabilidad, CostCenter=Contabilidad, Name=EFT-Contabilidad, Service=Observabilidad.
+Bucket temporal S3: Project=ADY1103-EFT, Rubro=Contabilidad, Environment=Lab, Owner=Antonia-Perez.
+Operaciones de etiquetado exitosas reportadas: instancia EC2, SG, EBS, grupo de logs, SNS, alarma de costo y alarma de incidentes.

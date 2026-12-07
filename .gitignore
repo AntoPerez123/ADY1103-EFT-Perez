@@ -1,0 +1,12 @@
+*.pem
+*.key
+.env
+.env.*
+.aws/
+venv/
+venv-eft/
+__pycache__/
+*.log
+*.deb
+*.csv
+*.out

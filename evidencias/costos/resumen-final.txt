@@ -1,0 +1,13 @@
+RESUMEN FINOPS — salida comunicada por la estudiante, 07-12-2026
+Ventana: últimos 13 días, USD. Telemetría simulada.
+Servicio          Produccion   Desarrollo
+EC2                 729.20       103.21
+RDS                 270.91        91.43
+Lambda              137.82         6.90
+S3                   60.38        15.25
+StepFunctions        44.15         3.47
+CloudWatch           30.37         9.05
+Total informado: 1,502.15 USD
+Produccion: 1,272.82 USD | Desarrollo: 229.32 USD
+EC2 Produccion: media/h 2.337, P95/h 4.961, P99/h 5.215, Max/h 5.768.
+Los subtotales redondeados pueden diferir en un centavo del total informado.

@@ -1,0 +1,13 @@
+Reconstrucción reproducible local del inyector oficial, no lectura de CloudWatch.
+Semilla ContaCloud SpA|Contabilidad. Fin: 2026-12-07 09:00 UTC, 13 días.
+Total modelo: 1502.1451 USD (redondea a 1502.15; coincide con CLI). Los 12 subtotales redondeados coinciden con el resumen final.
+UTC | modelo con anomalía USD/h | sin anomalía USD/h
+2026-11-26 10:00 | 2.7107 | 1.5060
+2026-11-26 11:00 | 2.4153 | 1.3418
+2026-11-26 12:00 | 3.2602 | 1.8112
+2026-11-26 13:00 | 3.1566 | 1.7537
+2026-11-26 14:00 | 3.0249 | 1.6805
+2026-11-26 15:00 | 3.1176 | 1.7320
+2026-11-26 16:00 | 2.8831 | 1.6017
+2026-11-26 17:00 | 3.1283 | 1.7380
+Exceso modelado: 10.5318 USD. Validación de puntos horarios en AWS pendiente.
